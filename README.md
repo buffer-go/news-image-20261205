@@ -14,8 +14,10 @@ stories, each verified against news reported that day:
    Lebanese soldiers amid Hezbollah protests in Beirut (Al Jazeera).
 2. **Bitcoin below $50,000** — Bitcoin falls under $50,000, a
    two-year low, on mounting encryption-security concerns (WSJ, BBC).
-3. **Bolton jailed** — former Trump adviser John Bolton is jailed
-   for mishandling classified material (BBC).
+3. **Bolton sentenced 6 months** — former Trump adviser John Bolton
+   is sentenced to six months by Judge Chuang in Greenbelt for
+   mishandling classified material (BBC, AP); he self-surrenders
+   and reports to prison on 8 February 2027.
 4. **Kim ends China visit** — North Korea's Kim Jong Un concludes
    his state visit to China after talks with Xi Jinping.
 5. **Norway shakes up Nobel committee** — Norway's Labour Party
